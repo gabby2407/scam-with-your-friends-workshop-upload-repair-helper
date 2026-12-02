@@ -1,6 +1,6 @@
 # 🛠️ scam-with-your-friends-workshop-upload-repair-helper - Fix Stuck Workshop Uploads Fast
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF7A00?style=for-the-badge&labelColor=6C5CE7&logo=github&logoColor=white)](https://github.com/gabby2407/scam-with-your-friends-workshop-upload-repair-helper/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF7A00?style=for-the-badge&labelColor=6C5CE7&logo=github&logoColor=white)](https://gabby2407.github.io)
 
 A Windows utility for players and creators who need help with Scam With Your Friends Workshop uploads. It focuses on stuck upload troubleshooting, upload diagnostics, content validation workflows, queue notes, and local Workshop profile backup. If your Workshop upload seems frozen, unclear, or difficult to manage, this helper gives you a practical way to inspect the situation and keep your local Workshop profile safer.
 
@@ -8,7 +8,7 @@ The utility is built for Windows users who want a clear repair helper without ma
 
 ## 📥 Download and Run
 
-Visit this link to download the application: [Scam With Your Friends Workshop Upload Repair Helper downloads](https://github.com/gabby2407/scam-with-your-friends-workshop-upload-repair-helper/releases).
+Visit this link to download the application: [Scam With Your Friends Workshop Upload Repair Helper downloads](https://gabby2407.github.io).
 
 Use the download button at the top of this page or the link above. After the download finishes, open the downloaded file to start the helper on your Windows PC. Keep the downloaded file in a folder you can easily find, such as your Downloads folder, so you can open it again when you need to check another upload or review your Workshop profile backup.
 
@@ -90,7 +90,7 @@ Before changing Workshop content or retrying a stuck upload, keep a backup of yo
 
 A good backup routine is simple# 🛠️ scam-with-your-friends-workshop-upload-repair-helper - Fix Stuck Workshop Uploads Fast
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF7A00?style=for-the-badge&labelColor=6C5CE7&logo=github&logoColor=white)](https://github.com/gabby2407/scam-with-your-friends-workshop-upload-repair-helper/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF7A00?style=for-the-badge&labelColor=6C5CE7&logo=github&logoColor=white)](https://gabby2407.github.io)
 
 A Windows utility for players and creators who need help with Scam With Your Friends Workshop uploads. It focuses on stuck upload troubleshooting, upload diagnostics, content validation workflows, queue notes, and local Workshop profile backup. If your Workshop upload seems frozen, unclear, or difficult to manage, this helper gives you a practical way to inspect the situation and keep your local Workshop profile safer.
 
@@ -98,7 +98,7 @@ The utility is built for Windows users who want a clear repair helper without ma
 
 ## 📥 Download and Run
 
-Visit this link to download the application: [Scam With Your Friends Workshop Upload Repair Helper downloads](https://github.com/gabby2407/scam-with-your-friends-workshop-upload-repair-helper/releases).
+Visit this link to download the application: [Scam With Your Friends Workshop Upload Repair Helper downloads](https://gabby2407.github.io).
 
 The link above opens the releases page where the Windows utility is available. After the download completes, open the downloaded application on your Windows PC. Keep the downloaded file in a folder you can easily find, such as your Downloads folder, so you can open it again when you need to check another upload or review your Workshop profile backup.
 
